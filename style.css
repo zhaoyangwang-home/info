@@ -133,6 +133,17 @@ h2 {
   margin-bottom: 20px;
 }
 
+.section-updated {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f7f3f8;
+  color: #665c68;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 /* ---------- Footer ---------- */
 
 footer {
